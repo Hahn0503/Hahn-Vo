@@ -2862,6 +2862,43 @@ window.PRODUCTS = [
   "shopifyId": "10918597001544"
  },
  {
+  "id": "p667",
+  "brand": "Piaget",
+  "name": "Limelight Gala 32 mm G0A39163 Roségold Diamant-Pavé",
+  "ref": "G0A39163",
+  "price": 15490,
+  "listPrice": null,
+  "status": "anfrage",
+  "category": "uhren",
+  "fullset": "Nur Papiere",
+  "rating": "Sehr gut",
+  "year": null,
+  "size": "32 mm",
+  "material": "Roségold",
+  "dial": "Diamantbesetzt",
+  "strap": "Satin",
+  "movement": "Quarz",
+  "caliber": null,
+  "glass": null,
+  "gender": "Damen",
+  "tax": "Differenzbesteuerung",
+  "sku": null,
+  "code": "667-26",
+  "added": "2026-11-28T20:42:08Z",
+  "desc": "Hier präsentieren wir die Piaget Limelight Gala in 32 mm, Ref. G0A39163, aus 18 Karat Roségold — Lünette und die charakteristisch geschwungenen, asymmetrischen Hörner sind mit Brillanten besetzt, das Zifferblatt ist vollständig mit Diamanten gepflastert.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nLaut Piaget-Echtheitszertifikat tragen Gehäuse und Zifferblatt Diamanten mit insgesamt 2,92 ct (Farbe bis G, Reinheit IF bis VVS). Getragen wird die Uhr am weißen Satinband; ein komplett neues, originales Piaget-Armband in Weiß ist bereits bestellt und wird mitgeliefert, inklusive Rechnung aus 2026. Geliefert mit Piaget-Echtheitszertifikat und Garantiekarte. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+  "note": "Ein komplett neues, originales Piaget-Armband in Weiß ist bereits bei Piaget bestellt und wird mitgeliefert – inklusive Rechnung aus 2026.",
+  "warranty": null,
+  "images": [
+   "assets/products/p667/0.jpg",
+   "assets/products/p667/1.jpg",
+   "assets/products/p667/2.jpg",
+   "assets/products/p667/3.jpg",
+   "assets/products/p667/4.jpg",
+   "assets/products/p667/5.jpg"
+  ],
+  "shopifyId": "10948067983688"
+ },
+ {
   "id": "p395",
   "brand": "Omega",
   "name": "Seamaster Aqua Terra GMT",
@@ -3826,6 +3863,7 @@ window.SHOPIFY = {
   "p651": "10631554072904",
   "p654": "10896734814536",
   "p662": "10918597001544",
+  "p667": "10948067983688",
   "p395": "10219713298760",
   "p649": "10468696719688",
   "p656": "10713379078472",
@@ -3846,6 +3884,6 @@ window.SHOPIFY = {
   "p663": "10918598672712",
   "p642": "10412090753352",
   "p655": "10699968545096",
-  "p667": "10948067983688"
+  "p666": "10948547936584"
  }
 };

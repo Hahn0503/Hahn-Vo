@@ -881,6 +881,45 @@
     "assets/products/p667/5.jpg"
    ],
    "shopifyId": "10948067983688"
+  },
+  {
+   "id": "p666",
+   "brand": "Patek Philippe",
+   "name": "World Time 7130G-016 Weißgold Diamant-Lünette Jahr 2022",
+   "ref": "7130G-016",
+   "price": 34990,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Full Set (Box & Papiere)",
+   "rating": "Sehr gut",
+   "year": "2022",
+   "size": "36 mm",
+   "material": "Weißgold",
+   "dial": "Blau",
+   "strap": "Leder",
+   "movement": "Automatik",
+   "caliber": "240 HU",
+   "glass": null,
+   "gender": "Damen",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P666",
+   "code": "666-26",
+   "added": "2026-11-28T20:50:08Z",
+   "desc": "Hier präsentieren wir die Patek Philippe Complications World Time, Ref. 7130G-016, aus dem Jahr 2022 — 18 Karat Weißgold, Lünette mit 89 Diamanten (1,092 ct) und blaues Zifferblatt mit guillochiertem Zentrum, umgeben vom 24-Stunden- und Städtering für 24 Zeitzonen.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nAngetrieben vom Manufakturkaliber 240 HU mit Mikrorotor und 33 Steinen, sichtbar durch den Glasboden. Getragen wird die Uhr am blauen Patek-Philippe-Lederband. Gekauft 2022 bei Juwelier Wempe in Frankfurt und geliefert als Full Set mit allen Dokumenten und Papieren, Certificate of Origin, Garantiekarte, Umkarton und Patek-Philippe-Box. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": "Full Set aus 2022, gekauft bei Juwelier Wempe in Frankfurt. Es kommt alles dazu: alle Dokumente und Papiere, Certificate of Origin, Garantiekarte, Umkarton und die Patek-Philippe-Box.",
+   "warranty": null,
+   "images": [
+    "assets/products/p666/0.jpg",
+    "assets/products/p666/1.jpg",
+    "assets/products/p666/2.jpg",
+    "assets/products/p666/3.jpg",
+    "assets/products/p666/4.jpg",
+    "assets/products/p666/5.jpg",
+    "assets/products/p666/6.jpg",
+    "assets/products/p666/7.jpg"
+   ],
+   "shopifyId": "10948547936584"
   }
  ]
 }
