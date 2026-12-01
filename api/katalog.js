@@ -11,7 +11,8 @@
 var shop = require('./_shop');
 
 /* Uhren, die nicht im Shop erscheinen sollen — interne Codes. */
-var AUSSCHLUSS = ['570-26', '640-26', '530-26', '470', '206', '550-26'];
+var AUSSCHLUSS = ['570-26', '640-26', '530-26', '470', '206', '550-26',
+  '4267' /* Cartier Santos Galbée, an Bestellung #1007 — nicht löschbar, 01.12.2026 */];
 
 /* Rückfall für das Metafeld uhr.hinweis. Nach dem Anlegen einer neuen
  * Metafeld-Definition dauert es je nach Region bis zu einer Stunde, bis die
