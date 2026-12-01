@@ -920,6 +920,38 @@
     "assets/products/p666/7.jpg"
    ],
    "shopifyId": "10948547936584"
+  },
+  {
+   "id": "p668",
+   "brand": "Rolex",
+   "name": "Cosmograph Daytona 126518LN Gelbgold Oysterflex Schwarz Jahr 2026",
+   "ref": "126518LN",
+   "price": 49750,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Full Set (Box & Papiere)",
+   "rating": "Ungetragen",
+   "year": "2026",
+   "size": "40 mm",
+   "material": "Gelbgold",
+   "dial": "Schwarz",
+   "strap": "Kautschuk (Oysterflex)",
+   "movement": "Automatik",
+   "caliber": null,
+   "glass": null,
+   "gender": "Herren",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P668",
+   "code": "K-24",
+   "added": "2026-12-01T10:56:58Z",
+   "desc": "Hier präsentieren wir die Rolex Cosmograph Daytona, Ref. 126518LN, aus November 2026 – komplett neu und ungetragen. Das 40-mm-Oyster-Gehäuse aus 18 Karat Gelbgold trägt die Monoblock-Lünette aus schwarzem Cerachrom mit Tachymeterskala, dazu das schwarze Zifferblatt mit goldenen Totalisatorringen.\n\nGetragen wird die Uhr am Oysterflex-Band mit Oysterlock-Sicherheitsfaltschließe und Glidelock-Verlängerungssystem. Geliefert im kompletten Full Set mit Garantiekarte aus der Europäischen Union vom Erstbesitzer. Weitere Bilder der Uhr werden diese Woche hochgeladen.",
+   "note": "Die Uhr ist komplett neu und ungetragen, aus November 2026. Sie kommt im kompletten Full Set; die Garantiekarte stammt aus der Europäischen Union und ist auf den Erstbesitzer ausgestellt.\n\nWeitere Bilder dieser Uhr laden wir im Laufe dieser Woche hoch.",
+   "warranty": null,
+   "images": [
+    "assets/products/p668/0.jpg"
+   ],
+   "shopifyId": "10961591206216"
   }
  ]
 }
