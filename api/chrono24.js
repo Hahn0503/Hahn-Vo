@@ -46,6 +46,7 @@ var EINSTELLUNGEN = {
     '661-26': 6350,    // Zenith Chronomaster Revival Shadow 97.T384.4061, Website 5.990 € (Hannes, 25.11.2026)
     '662-26': 13190,   // JLC Master Control Perpetual Q149842A, Website 12.590 € (Hannes, 25.11.2026)
     '663-26': 4850,    // Breitling Navitimer 01 AB012012, Website 4.650 € (Hannes, 25.11.2026)
+    '669-26': 5790,    // Cartier Santos Galbée XL W20098D6, Website 5.490 € (Hannes, 01.12.2026)
   },
 
   /* Uhren ohne Bestand gar nicht erst ausliefern. Dadurch verschwindet eine
