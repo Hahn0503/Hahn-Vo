@@ -1330,15 +1330,7 @@ window.PRODUCTS = [
   "note": "Jeder Zeitmesser wird auf Echtheit, Funktion und Ganggenauigkeit überprüft. Sie bekommen also das Rundum-Sorglos-Paket und zusätzlich 24 Monate Garantie, wobei die Wasserdichtigkeit ausgeschlossen ist.\n\nLieferumfang: Cartier-Box mit Umkarton. Das Kissen in der Box ist nicht original (Aftermarket).\n\nZusätzlich liegen 2 Bandglieder bei – damit passt das Armband an einen Handgelenksumfang von ca. 18,5 cm.",
   "warranty": 24,
   "images": [
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/65ddbc9d-2a28-498a-b74d-9dfeae396d39.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/54991789-d3c1-4e81-9fde-d407f8aec3d2.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/ddcb568e-ea2c-4bf3-a5f5-37598157e317.jpg?v=1791865331",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/eaf63672-8d7f-4d60-a4e2-45d9eb2b0ddd.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/cd5da159-2269-4e3d-aa8e-34adbde1b9f2.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/a18fea0c-8f75-4467-9d61-a3529584794f.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/ac1aaf9f-4458-4fbf-b320-1ac8c9b805c1.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/1d83b133-7bb9-41f3-ab6f-b3f0c3e25a43.jpg?v=1791865332",
-   "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/9b9fc688-9ff9-409c-b9bb-c58c969cee14.jpg?v=1791865332"
+   "assets/products/s8591048/0.jpg"
   ],
   "shopifyId": "10340578591048"
  },
