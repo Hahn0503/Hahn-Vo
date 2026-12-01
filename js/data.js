@@ -2899,6 +2899,38 @@ window.PRODUCTS = [
   "shopifyId": "10948547936584"
  },
  {
+  "id": "p668",
+  "brand": "Rolex",
+  "name": "Cosmograph Daytona 126518LN Gelbgold Oysterflex Schwarz Jahr 2026",
+  "ref": "126518LN",
+  "price": 49750,
+  "listPrice": null,
+  "status": "anfrage",
+  "category": "uhren",
+  "fullset": "Full Set (Box & Papiere)",
+  "rating": "Ungetragen",
+  "year": "2026",
+  "size": "40 mm",
+  "material": "Gelbgold",
+  "dial": "Schwarz",
+  "strap": "Kautschuk (Oysterflex)",
+  "movement": "Automatik",
+  "caliber": null,
+  "glass": null,
+  "gender": "Herren",
+  "tax": "Differenzbesteuerung",
+  "sku": null,
+  "code": "K-24",
+  "added": "2026-12-01T10:56:58Z",
+  "desc": "Hier präsentieren wir die Rolex Cosmograph Daytona, Ref. 126518LN, aus November 2026 – komplett neu und ungetragen. Das 40-mm-Oyster-Gehäuse aus 18 Karat Gelbgold trägt die Monoblock-Lünette aus schwarzem Cerachrom mit Tachymeterskala, dazu das schwarze Zifferblatt mit goldenen Totalisatorringen.\n\nGetragen wird die Uhr am Oysterflex-Band mit Oysterlock-Sicherheitsfaltschließe und Glidelock-Verlängerungssystem. Geliefert im kompletten Full Set mit Garantiekarte aus der Europäischen Union vom Erstbesitzer. Weitere Bilder der Uhr werden diese Woche hochgeladen.",
+  "note": "Die Uhr ist komplett neu und ungetragen, aus November 2026. Sie kommt im kompletten Full Set; die Garantiekarte stammt aus der Europäischen Union und ist auf den Erstbesitzer ausgestellt.\n\nWeitere Bilder dieser Uhr laden wir im Laufe dieser Woche hoch.",
+  "warranty": null,
+  "images": [
+   "assets/products/p668/0.jpg"
+  ],
+  "shopifyId": "10961591206216"
+ },
+ {
   "id": "p649",
   "brand": "Cartier",
   "name": "Santos Galbée 29 x 41 mm Stahl/Gelbgold Ref. 1566",
@@ -2975,43 +3007,6 @@ window.PRODUCTS = [
    "assets/products/p656/6.jpg"
   ],
   "shopifyId": "10713379078472"
- },
- {
-  "id": "p393",
-  "brand": "Rolex",
-  "name": "Datejust 41, schwarzes Zifferblatt",
-  "ref": "126300",
-  "price": 9290,
-  "listPrice": 9900,
-  "status": "reserved",
-  "category": "uhren",
-  "fullset": "Full Set (Box & Papiere)",
-  "rating": "Neu",
-  "year": "2026",
-  "size": "41 mm",
-  "material": "Edelstahl",
-  "dial": "Schwarz",
-  "strap": "Edelstahl",
-  "movement": "Automatik",
-  "caliber": "3235",
-  "glass": "Saphirglas",
-  "gender": "Herren",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "385",
-  "added": "2026-08-21T07:52:31Z",
-  "desc": "Hier präsentieren wir die Rolex Datejust 41 aus dem Jahr 2026 im Full Set. Unsere Bilder sind unbearbeitet und zeigen jedes Detail — mehr, als das bloße Auge wahrnimmt.\n\nReferenz\n126300\n\nBaujahr\n2026\n\nDurchmesser\n41 mm\n\nGehäuse\nEdelstahl\n\nZifferblatt\nSchwarz\n\nBand\nEdelstahl\n\nLieferumfang\nFull Set, Papiere, Box\n\nJede Uhr wird vor dem Verkauf geprüft. 12 Monate Garantie auf das Werk, 14 Tage Rückgaberecht, weltweiter versicherter Versand oder persönliche Übergabe in unserem Showroom in Frankfurt.",
-  "note": null,
-  "warranty": null,
-  "images": [
-   "assets/products/p393/0.jpg",
-   "assets/products/p393/1.jpg",
-   "assets/products/p393/2.jpg",
-   "assets/products/p393/3.jpg",
-   "assets/products/p393/4.jpg",
-   "assets/products/p393/5.jpg"
-  ],
-  "shopifyId": "10219713331528"
  },
  {
   "id": "p659",
@@ -3903,6 +3898,7 @@ window.SHOPIFY = {
   "p662": "10918597001544",
   "p667": "10948067983688",
   "p666": "10948547936584",
+  "p668": "10961591206216",
   "p649": "10468696719688",
   "p656": "10713379078472",
   "p659": "10895867150664",
@@ -3922,7 +3918,6 @@ window.SHOPIFY = {
   "p657": "10905106448712",
   "p663": "10918598672712",
   "p642": "10412090753352",
-  "p655": "10699968545096",
-  "p668": "10961591206216"
+  "p655": "10699968545096"
  }
 };
