@@ -2884,7 +2884,7 @@ window.PRODUCTS = [
  {
   "id": "p671",
   "brand": "IWC",
-  "name": "Portugieser Ewiger Kalender 44 mm Rotgold Zifferblatt Silber",
+  "name": "Portugieser Ewiger Kalender 42 mm Rotgold Zifferblatt Silber",
   "ref": "IW502213",
   "price": 18990,
   "listPrice": null,
@@ -2893,7 +2893,7 @@ window.PRODUCTS = [
   "fullset": "Nur Papiere",
   "rating": "Sehr gut",
   "year": null,
-  "size": "44 mm",
+  "size": "42 mm",
   "material": "Rotgold",
   "dial": "Silber",
   "strap": "Alligatorleder",
