@@ -539,7 +539,7 @@ window.PRODUCTS = [
   "brand": "Panerai",
   "name": "Radiomir Handaufzug",
   "ref": "PAM01385",
-  "price": 5450,
+  "price": 4490,
   "listPrice": null,
   "status": "available",
   "category": "uhren",
