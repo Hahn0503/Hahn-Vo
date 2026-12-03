@@ -540,7 +540,7 @@ window.PRODUCTS = [
   "name": "Radiomir Handaufzug",
   "ref": "PAM01385",
   "price": 4490,
-  "listPrice": null,
+  "listPrice": 5450,
   "status": "available",
   "category": "uhren",
   "fullset": "Full Set (Box & Papiere)",
