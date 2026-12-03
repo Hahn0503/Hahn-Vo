@@ -2882,6 +2882,38 @@ window.PRODUCTS = [
   "shopifyId": "10961591206216"
  },
  {
+  "id": "p671",
+  "brand": "IWC",
+  "name": "Portugieser Ewiger Kalender 44 mm Rotgold Zifferblatt Silber",
+  "ref": "IW502213",
+  "price": 18990,
+  "listPrice": null,
+  "status": "anfrage",
+  "category": "uhren",
+  "fullset": "Nur Papiere",
+  "rating": "Sehr gut",
+  "year": null,
+  "size": "44 mm",
+  "material": "Rotgold",
+  "dial": "Silber",
+  "strap": "Alligatorleder",
+  "movement": "Automatik",
+  "caliber": null,
+  "glass": null,
+  "gender": "Herren",
+  "tax": "Regelbesteuerung",
+  "sku": null,
+  "code": "671-26",
+  "added": "2026-12-03T11:51:43Z",
+  "desc": "Hier präsentieren wir den IWC Portugieser Ewiger Kalender, Ref. IW502213, mit Gehäuse aus 18 Karat Rotgold. Silbernes Zifferblatt mit Mondphase, vierstelliger Jahresanzeige, Wochentag, Datum, Monat und Gangreserveanzeige, dazu ein Alligatorlederband.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nAngetrieben vom IWC-Automatikwerk mit sieben Tagen Gangreserve. Geliefert mit der IWC Garantiekarte. Der Verkauf erfolgt regelbesteuert, die Mehrwertsteuer ist ausweisbar. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+  "note": "Lieferzeit ca. 10 Tage.\n\nWeitere Bilder folgen in Kürze.",
+  "warranty": null,
+  "images": [
+   "assets/products/p671/0.jpg"
+  ],
+  "shopifyId": "10967393763656"
+ },
+ {
   "id": "p649",
   "brand": "Cartier",
   "name": "Santos Galbée 29 x 41 mm Stahl/Gelbgold Ref. 1566",
@@ -3510,6 +3542,7 @@ window.SHOPIFY = {
   "p667": "10948067983688",
   "p666": "10948547936584",
   "p668": "10961591206216",
+  "p671": "10967393763656",
   "p649": "10468696719688",
   "p656": "10713379078472",
   "p659": "10895867150664",
@@ -3521,6 +3554,6 @@ window.SHOPIFY = {
   "p5825": "10219857674568",
   "p642": "10412090753352",
   "p655": "10699968545096",
-  "p671": "10967393763656"
+  "p672": "10967469883720"
  }
 };
