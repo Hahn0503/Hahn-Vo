@@ -2914,6 +2914,40 @@ window.PRODUCTS = [
   "shopifyId": "10967393763656"
  },
  {
+  "id": "p672",
+  "brand": "Glashütte Original",
+  "name": "Senator Chronometer 42 mm Rotgold Zifferblatt Silber Jahr 2022",
+  "ref": "1-58-01-02-05-30",
+  "price": 18990,
+  "listPrice": null,
+  "status": "anfrage",
+  "category": "uhren",
+  "fullset": "Full Set (Box & Papiere)",
+  "rating": "Sehr gut",
+  "year": "2022",
+  "size": "42 mm",
+  "material": "Rotgold",
+  "dial": "Silber",
+  "strap": "Alligatorleder (Dunkelbraun)",
+  "movement": "Handaufzug",
+  "caliber": "58-01",
+  "glass": "Saphirglas",
+  "gender": "Herren",
+  "tax": "Differenzbesteuerung",
+  "sku": null,
+  "code": "K-35",
+  "added": "2026-12-03T12:09:57Z",
+  "desc": "Hier präsentieren wir den Glashütte Original Senator Chronometer, Ref. 1-58-01-02-05-30, aus dem Jahr 2022 im Full Set in sehr gutem Zustand. Das 42-mm-Gehäuse aus Rotgold trägt ein silberfarbenes Zifferblatt mit römischen Ziffern, gebläuten Poire-Zeigern, Panoramadatum, Gangreserve- und Tag-/Nacht-Anzeige.\n\nAngetrieben vom Handaufzugskaliber 58-01 mit 44 Stunden Gangreserve und Sekunden-Nullstopp mit Minutenrastung, als Chronometer nach deutscher Chronometerprüfung zertifiziert. Saphirglas, verschraubter Glasboden, 5 bar wasserdicht, dunkelbraunes Alligatorlederband.",
+  "note": "Weitere Bilder dieser Uhr folgen in Kürze.",
+  "warranty": null,
+  "images": [
+   "assets/products/p672/0.jpg",
+   "assets/products/p672/1.jpg",
+   "assets/products/p672/2.jpg"
+  ],
+  "shopifyId": "10967469883720"
+ },
+ {
   "id": "p649",
   "brand": "Cartier",
   "name": "Santos Galbée 29 x 41 mm Stahl/Gelbgold Ref. 1566",
@@ -3543,6 +3577,7 @@ window.SHOPIFY = {
   "p666": "10948547936584",
   "p668": "10961591206216",
   "p671": "10967393763656",
+  "p672": "10967469883720",
   "p649": "10468696719688",
   "p656": "10713379078472",
   "p659": "10895867150664",
@@ -3553,7 +3588,6 @@ window.SHOPIFY = {
   "p663": "10918598672712",
   "p5825": "10219857674568",
   "p642": "10412090753352",
-  "p655": "10699968545096",
-  "p672": "10967469883720"
+  "p655": "10699968545096"
  }
 };
