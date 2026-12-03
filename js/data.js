@@ -2933,7 +2933,7 @@ window.PRODUCTS = [
   "caliber": "58-01",
   "glass": "Saphirglas",
   "gender": "Herren",
-  "tax": "Differenzbesteuerung",
+  "tax": "Regelbesteuerung",
   "sku": null,
   "code": "K-35",
   "added": "2026-12-03T12:09:57Z",
