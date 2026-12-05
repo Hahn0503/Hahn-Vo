@@ -2848,7 +2848,8 @@ window.PRODUCTS = [
    "assets/products/p668/0.jpg",
    "assets/products/p668/1.jpg",
    "assets/products/p668/2.jpg",
-   "assets/products/p668/3.jpg"
+   "assets/products/p668/3.jpg",
+   "assets/products/p668/4.jpg"
   ],
   "shopifyId": "10961591206216"
  },
