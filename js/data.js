@@ -2846,7 +2846,8 @@ window.PRODUCTS = [
   "warranty": null,
   "images": [
    "assets/products/p668/0.jpg",
-   "assets/products/p668/1.jpg"
+   "assets/products/p668/1.jpg",
+   "assets/products/p668/2.jpg"
   ],
   "shopifyId": "10961591206216"
  },
