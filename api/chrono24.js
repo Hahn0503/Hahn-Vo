@@ -47,6 +47,7 @@ var EINSTELLUNGEN = {
     '662-26': 13190,   // JLC Master Control Perpetual Q149842A, Website 12.590 € (Hannes, 25.11.2026)
     '663-26': 4850,    // Breitling Navitimer 01 AB012012, Website 4.650 € (Hannes, 25.11.2026)
     '669-26': 5790,    // Cartier Santos Galbée XL W20098D6, Website 5.490 € (Hannes, 01.12.2026)
+    '673-26': 5690,    // Nomos Club Sport neomatik Worldtimer Abu Dhabi 791.S2, Website 5.190 € (Hannes, 05.12.2026)
   },
 
   /* Uhren ohne Bestand gar nicht erst ausliefern. Dadurch verschwindet eine
