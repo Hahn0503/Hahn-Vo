@@ -49,6 +49,7 @@ var EINSTELLUNGEN = {
     '669-26': 5790,    // Cartier Santos Galbée XL W20098D6, Website 5.490 € (Hannes, 01.12.2026)
     '673-26': 5690,    // Nomos Club Sport neomatik Worldtimer Abu Dhabi 791.S2, Website 5.190 € (Hannes, 05.12.2026)
     '674-26': 3990,    // Tudor Pelagos 39 25407N, Website 3.650 € (Hannes, 05.12.2026)
+    '679-26': 5490,    // Omega Planet Ocean Chronograph 215.30.46.51.01.002, Website 5.190 € (Hannes, 06.12.2026)
   },
 
   /* Uhren ohne Bestand gar nicht erst ausliefern. Dadurch verschwindet eine
