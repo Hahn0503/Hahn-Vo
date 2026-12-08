@@ -986,6 +986,47 @@
     "assets/products/p672/1.jpg?v=2"
    ],
    "shopifyId": "10967469883720"
+  },
+  {
+   "id": "p682",
+   "brand": "Patek Philippe",
+   "name": "Annual Calendar 4936G Perlmutt Weißgold Diamanten",
+   "ref": "4936G-001",
+   "price": 22790,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Nur Box",
+   "rating": "Sehr gut",
+   "year": null,
+   "size": "37 mm",
+   "material": "Weißgold",
+   "dial": "Perlmutt braun",
+   "strap": "Leder",
+   "movement": "Automatik",
+   "caliber": null,
+   "glass": null,
+   "gender": "Damen",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P682",
+   "code": "682-26",
+   "added": "2026-12-08T10:09:39Z",
+   "desc": "Hier präsentieren wir die Patek Philippe Annual Calendar, Ref. 4936G-001, in Weißgold. Das braune Perlmutt-Zifferblatt mit aufgesetzten römischen Ziffern zeigt Wochentag und Monat in zwei Hilfszifferblättern, dazu Mondphase und Datum bei 6 Uhr; Lünette und Krone sind mit Diamanten besetzt.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nAutomatikwerk, sichtbar durch den Glasboden, am pinkfarbenen Lederband mit originaler Patek Philippe Dornschließe in Weißgold. Die Uhr wird mit einer Patek Philippe Travelbox geliefert. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": null,
+   "warranty": null,
+   "images": [
+    "assets/products/p682/0.jpg",
+    "assets/products/p682/1.jpg",
+    "assets/products/p682/2.jpg",
+    "assets/products/p682/3.jpg",
+    "assets/products/p682/4.jpg",
+    "assets/products/p682/5.jpg",
+    "assets/products/p682/6.jpg",
+    "assets/products/p682/7.jpg",
+    "assets/products/p682/8.jpg",
+    "assets/products/p682/9.jpg"
+   ],
+   "shopifyId": "10978254913864"
   }
  ]
 }
