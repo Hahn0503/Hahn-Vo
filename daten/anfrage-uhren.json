@@ -1027,6 +1027,48 @@
     "assets/products/p682/9.jpg"
    ],
    "shopifyId": "10978254913864"
+  },
+  {
+   "id": "p691",
+   "brand": "Patek Philippe",
+   "name": "Ellipse 3648 Weißgold Blau mit J.P. Ecoffey Armband",
+   "ref": "3648",
+   "price": 19990,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Nur Uhr",
+   "rating": "Gut",
+   "year": null,
+   "size": "27 × 32 mm",
+   "material": "Weißgold",
+   "dial": "Blau",
+   "strap": "Weißgold",
+   "movement": "Handaufzug",
+   "caliber": null,
+   "glass": null,
+   "gender": "Damen",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P691",
+   "code": "691-26",
+   "added": "2026-12-09T19:33:01Z",
+   "desc": "Hier präsentieren wir die Patek Philippe Ellipse, Ref. 3648, in 18 Karat Weißgold mit blauem Sonnenschliff-Zifferblatt und originalem Patek Philippe Etui.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDie Ellipse d'Or gehört seit 1968 zu den Klassikern von Patek Philippe, ihr Gehäuse folgt dem Goldenen Schnitt. Dieses Exemplar trägt das seltene geflochtene Weißgold-Armband von J.P. Ecoffey. In der unteren Hälfte des Zifferblatts sind kleine Risse zu sehen; die Uhr läuft einwandfrei. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": "Das Armband stammt von Jean-Pierre Ecoffey, dem Genfer Armbandhersteller, der für Patek Philippe gefertigt hat – seine Punze ist auf der Schließe zu sehen.\n\nBitte beachten Sie: In der unteren Hälfte des Zifferblatts sind kleine Risse zu sehen, auf den Bildern sind sie gut zu erkennen. Die Uhr läuft einwandfrei. Handgelenksumfang bis zu 18,5 cm. Geliefert mit originalem Patek Philippe Etui.",
+   "warranty": null,
+   "images": [
+    "assets/products/p691/0.jpg",
+    "assets/products/p691/1.jpg",
+    "assets/products/p691/2.jpg",
+    "assets/products/p691/3.jpg",
+    "assets/products/p691/4.jpg",
+    "assets/products/p691/5.jpg",
+    "assets/products/p691/6.jpg",
+    "assets/products/p691/7.jpg",
+    "assets/products/p691/8.jpg",
+    "assets/products/p691/9.jpg",
+    "assets/products/p691/10.jpg"
+   ],
+   "shopifyId": "10981683724616"
   }
  ]
 }
