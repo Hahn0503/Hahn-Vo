@@ -1500,7 +1500,8 @@ window.PRODUCTS = [
   "note": null,
   "warranty": null,
   "images": [
-   "assets/products/p652/0.jpg"
+   "assets/products/p652/0.jpg",
+   "assets/products/p652/1.jpg"
   ],
   "shopifyId": "10631556399432"
  },
