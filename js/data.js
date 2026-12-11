@@ -2901,46 +2901,6 @@ window.PRODUCTS = [
   "shopifyId": "10973218734408"
  },
  {
-  "id": "p655",
-  "brand": "Rolex",
-  "name": "Oyster Perpetual 36 mm 126000 Zifferblatt Tiffany-Blau Jahr 2025",
-  "ref": "126000",
-  "price": 11450,
-  "listPrice": null,
-  "status": "sold",
-  "category": "uhren",
-  "fullset": "Full Set (Box & Papiere)",
-  "rating": "Ungetragen",
-  "year": "2025",
-  "size": "36 mm",
-  "material": "Edelstahl",
-  "dial": "Türkis (Tiffany)",
-  "strap": "Edelstahl (Oyster)",
-  "movement": "Automatik",
-  "caliber": null,
-  "glass": null,
-  "gender": "Unisex",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "655-26",
-  "added": "2026-11-17T20:12:38Z",
-  "desc": "Hier präsentieren wir die Rolex Oyster Perpetual 36 in Edelstahl, Ref. 126000, aus dem Jahr 2025 — mit dem begehrten türkisfarbenen Zifferblatt, oft „Tiffany“ genannt. Die Uhr ist ungetragen.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\n36 mm Durchmesser, Oysterband aus Edelstahl, Automatikwerk. Geliefert als Full Set mit Box und Rolex-Garantiekarte von 2025. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
-  "note": "Ungetragen.",
-  "warranty": null,
-  "images": [
-   "assets/products/p655/0.jpg",
-   "assets/products/p655/1.jpg",
-   "assets/products/p655/2.jpg",
-   "assets/products/p655/3.jpg",
-   "assets/products/p655/4.jpg",
-   "assets/products/p655/5.jpg",
-   "assets/products/p655/6.jpg",
-   "assets/products/p655/7.jpg",
-   "assets/products/p655/8.jpg"
-  ],
-  "shopifyId": "10699968545096"
- },
- {
   "id": "p654",
   "brand": "Rolex",
   "name": "Datejust 41 mm 126300 Zifferblatt Wimbledon Jahr 2018",
@@ -2968,14 +2928,14 @@ window.PRODUCTS = [
   "note": null,
   "warranty": null,
   "images": [
-   "assets/products/p654/0.jpg",
-   "assets/products/p654/1.jpg",
-   "assets/products/p654/2.jpg",
-   "assets/products/p654/3.jpg",
-   "assets/products/p654/4.jpg",
-   "assets/products/p654/5.jpg",
-   "assets/products/p654/6.jpg",
-   "assets/products/p654/7.jpg"
+   "assets/products/p654/0.jpg?v=9",
+   "assets/products/p654/1.jpg?v=9",
+   "assets/products/p654/2.jpg?v=9",
+   "assets/products/p654/3.jpg?v=9",
+   "assets/products/p654/4.jpg?v=9",
+   "assets/products/p654/5.jpg?v=9",
+   "assets/products/p654/6.jpg?v=9",
+   "assets/products/p654/7.jpg?v=9"
   ],
   "shopifyId": "10896734814536"
  },
@@ -3214,7 +3174,7 @@ window.SHOPIFY = {
   "p648": "10764678005064",
   "p657": "10905106448712",
   "p677": "10973218734408",
-  "p655": "10699968545096",
+  "p654": "10896734814536",
   "p662": "10918597001544"
  }
 };
