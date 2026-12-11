@@ -105,6 +105,12 @@ def git(*args, ok_fail=False):
 
 
 def commit_und_push(pfade, nachricht):
+    # Pfade, die es weder auf der Platte noch im Repo gibt (z. B. Uhr ohne
+    # lokale Reservebilder), würden „git add" scheitern lassen.
+    pfade = [p for p in pfade if os.path.exists(os.path.join(ROOT, p)) or git('ls-files', '--', p)]
+    if not pfade:
+        sag('  nichts zu committen')
+        return None
     git('add', '--', *pfade)
     if not git('status', '--porcelain', '--', *pfade):
         sag('  nichts zu committen')
