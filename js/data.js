@@ -1504,7 +1504,8 @@ window.PRODUCTS = [
    "assets/products/p652/1.jpg",
    "assets/products/p652/2.jpg",
    "assets/products/p652/3.jpg",
-   "assets/products/p652/4.jpg"
+   "assets/products/p652/4.jpg",
+   "assets/products/p652/5.jpg"
   ],
   "shopifyId": "10631556399432"
  },
