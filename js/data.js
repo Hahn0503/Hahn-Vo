@@ -2901,45 +2901,6 @@ window.PRODUCTS = [
   "shopifyId": "10973218734408"
  },
  {
-  "id": "p654",
-  "brand": "Rolex",
-  "name": "Datejust 41 mm 126300 Zifferblatt Wimbledon Jahr 2018",
-  "ref": "126300",
-  "price": 8890,
-  "listPrice": null,
-  "status": "sold",
-  "category": "uhren",
-  "fullset": "Full Set (Box & Papiere)",
-  "rating": "Sehr gut",
-  "year": "2018",
-  "size": "41 mm",
-  "material": "Edelstahl",
-  "dial": "Schiefergrau (Wimbledon)",
-  "strap": "Edelstahl (Oyster)",
-  "movement": "Automatik",
-  "caliber": null,
-  "glass": null,
-  "gender": "Herren",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "654-26",
-  "added": "2026-11-23T15:06:17Z",
-  "desc": "Hier präsentieren wir die Rolex Datejust 41, Ref. 126300, aus dem Jahr 2018 im Full Set. Gehäuse aus Edelstahl mit glatter Lünette und Oysterband aus Edelstahl.\n\nDas schiefergraue Sonnenschliff-Zifferblatt („Wimbledon“) trägt grüne römische Ziffern und eine Datumsanzeige mit Zykloplupe bei 3 Uhr. 41 mm Durchmesser, Automatikwerk. Geliefert mit originaler Rolex Box und Papieren.",
-  "note": null,
-  "warranty": null,
-  "images": [
-   "assets/products/p654/0.jpg?v=9",
-   "assets/products/p654/1.jpg?v=9",
-   "assets/products/p654/2.jpg?v=9",
-   "assets/products/p654/3.jpg?v=9",
-   "assets/products/p654/4.jpg?v=9",
-   "assets/products/p654/5.jpg?v=9",
-   "assets/products/p654/6.jpg?v=9",
-   "assets/products/p654/7.jpg?v=9"
-  ],
-  "shopifyId": "10896734814536"
- },
- {
   "id": "p662",
   "brand": "Jaeger-LeCoultre",
   "name": "Master Control Perpetual Calendar 37 mm Q149842A Stahl Jahr 2004",
@@ -3174,6 +3135,6 @@ window.SHOPIFY = {
   "p648": "10764678005064",
   "p657": "10905106448712",
   "p677": "10973218734408",
-  "p654": "10896734814536"
+  "p662": "10918597001544"
  }
 };
