@@ -1658,45 +1658,6 @@ window.PRODUCTS = [
   "shopifyId": "10918596280648"
  },
  {
-  "id": "p669",
-  "brand": "Cartier",
-  "name": "Santos Galbée XL Automatik 32 x 45 mm Jahr 2012",
-  "ref": "W20098D6",
-  "price": 5490,
-  "listPrice": null,
-  "status": "available",
-  "category": "uhren",
-  "fullset": "Nur Papiere",
-  "rating": "Sehr gut",
-  "year": "2012",
-  "size": "32 x 45 mm",
-  "material": "Edelstahl",
-  "dial": "Weiß",
-  "strap": "Edelstahl",
-  "movement": "Automatik",
-  "caliber": null,
-  "glass": null,
-  "gender": "Herren",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "669-26",
-  "added": "2026-12-01T15:10:22Z",
-  "desc": "Hier präsentieren wir die Cartier Santos Galbée XL in Edelstahl, Ref. W20098D6, aus dem Jahr 2012 — weißes Zifferblatt mit römischen Ziffern, gebläute Zeiger, Datum und die markante verschraubte Lünette. Unsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\n32 x 45 mm Edelstahlgehäuse, Automatikwerk, Edelstahlband mit sichtbaren Schrauben. Geliefert mit der Cartier-Garantiekarte; zusätzliche Bandglieder liegen bei. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.\n\nBei Zahlung per Überweisung bitte als Verwendungszweck angeben: 669-26",
-  "note": null,
-  "warranty": null,
-  "images": [
-   "assets/products/p669/0.jpg",
-   "assets/products/p669/1.jpg",
-   "assets/products/p669/2.jpg",
-   "assets/products/p669/3.jpg",
-   "assets/products/p669/4.jpg",
-   "assets/products/p669/5.jpg",
-   "assets/products/p669/6.jpg",
-   "assets/products/p669/7.jpg"
-  ],
-  "shopifyId": "10961924653384"
- },
- {
   "id": "p664",
   "brand": "Sinn",
   "name": "103 St Klassik C Limited Edition 103.201 Jahr 2023",
@@ -2777,6 +2738,45 @@ window.PRODUCTS = [
    "assets/products/p682/9.jpg"
   ],
   "shopifyId": "10978254913864"
+ },
+ {
+  "id": "p669",
+  "brand": "Cartier",
+  "name": "Santos Galbée XL Automatik 32 x 45 mm Jahr 2012",
+  "ref": "W20098D6",
+  "price": 5490,
+  "listPrice": null,
+  "status": "sold",
+  "category": "uhren",
+  "fullset": "Nur Papiere",
+  "rating": "Sehr gut",
+  "year": "2012",
+  "size": "32 x 45 mm",
+  "material": "Edelstahl",
+  "dial": "Weiß",
+  "strap": "Edelstahl",
+  "movement": "Automatik",
+  "caliber": null,
+  "glass": null,
+  "gender": "Herren",
+  "tax": "Differenzbesteuerung",
+  "sku": null,
+  "code": "669-26",
+  "added": "2026-12-01T15:10:22Z",
+  "desc": "Hier präsentieren wir die Cartier Santos Galbée XL in Edelstahl, Ref. W20098D6, aus dem Jahr 2012 — weißes Zifferblatt mit römischen Ziffern, gebläute Zeiger, Datum und die markante verschraubte Lünette. Unsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\n32 x 45 mm Edelstahlgehäuse, Automatikwerk, Edelstahlband mit sichtbaren Schrauben. Geliefert mit der Cartier-Garantiekarte; zusätzliche Bandglieder liegen bei. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.\n\nBei Zahlung per Überweisung bitte als Verwendungszweck angeben: 669-26",
+  "note": null,
+  "warranty": null,
+  "images": [
+   "assets/products/p669/0.jpg",
+   "assets/products/p669/1.jpg",
+   "assets/products/p669/2.jpg",
+   "assets/products/p669/3.jpg",
+   "assets/products/p669/4.jpg",
+   "assets/products/p669/5.jpg",
+   "assets/products/p669/6.jpg",
+   "assets/products/p669/7.jpg"
+  ],
+  "shopifyId": "10961924653384"
  }
 ];
 
@@ -2944,7 +2944,6 @@ window.SHOPIFY = {
   "p633": "10711034822984",
   "p632": "10715517878600",
   "p661": "10918596280648",
-  "p669": "10961924653384",
   "p664": "10965077066056",
   "p673": "10973193011528",
   "p678": "10973218242888",
@@ -2972,6 +2971,7 @@ window.SHOPIFY = {
   "p671": "10967393763656",
   "p672": "10967469883720",
   "p691": "10981683724616",
-  "p682": "10978254913864"
+  "p682": "10978254913864",
+  "p669": "10961924653384"
  }
 };
