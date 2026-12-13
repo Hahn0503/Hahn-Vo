@@ -22,6 +22,7 @@ ersten Aufruf mit „Immer erlauben" — danach läuft alles ohne Nachfrage, das
 |---|---|
 | Link/Ordner → Uhr auf die Website | `uhr-anlegen` |
 | verkauft / reserviert / erhältlich / Preis / Sale | `uhr-status` |
+| „überall verkauft/deaktivieren" (Website + eBay + Kleinanzeigen + Chrono24, über Hannes' Chrome) | `uhr-status` |
 | komplett löschen | `uhr-loeschen` |
 | Bildreihenfolge, Cover, Hover, Bild raus/rein | `uhr-bilder` |
 | Gestaltung, Texte, Rezensionen, Seiten | `website-aendern` |

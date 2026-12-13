@@ -1,6 +1,6 @@
 ---
 name: uhr-status
-description: Eine Uhr auf verkauft, reserviert oder wieder erhältlich setzen oder ihren Preis ändern (auch Sale mit Streichpreis). Auslöser sind Produktlinks von hahn-vo.de mit „verkauft", „reservieren", „Reservierung raus", „Preis ändern", „auf Sale".
+description: Eine Uhr auf verkauft, reserviert oder wieder erhältlich setzen oder ihren Preis ändern (auch Sale mit Streichpreis). Auslöser sind Produktlinks von hahn-vo.de mit „verkauft", „reservieren", „Reservierung raus", „Preis ändern", „auf Sale" — und „überall verkauft/deaktivieren" (dann auch eBay, Kleinanzeigen, Chrono24 beenden).
 ---
 
 # Status oder Preis einer Uhr ändern
@@ -52,6 +52,32 @@ Besucher-Zwischenspeicher — baut die Rückfalldatei und committet.
 Bei **verkauft** und **reserviert** nach „Alle Schritte erledigt" automatisch die Story posten —
 Skill `instagram-story` lesen und ausführen, ohne Rückfrage (außer „ohne Instagram"). Gilt für jede
 Uhr im Auftrag, auch wenn Instagram nicht erwähnt wird. Bei erhältlich/Preis/Hinweis keine Story.
+
+## „Überall verkauft" / „überall deaktivieren" (Hannes, 13.12.2026)
+
+Heißt: Website **und** alle Verkaufsplattformen. Reihenfolge, ohne Rückfrage:
+
+1. Website wie oben (`status … verkauft`) bis „Alle Schritte erledigt", dann die Instagram-Story.
+2. **eBay:** `https://www.ebay.de/sh/lst/active` → Angebot finden → „Weitere Aktionen" → „Angebot beenden" → bestätigen.
+3. **Kleinanzeigen:** `https://www.kleinanzeigen.de/m-meine-anzeigen.html` → Anzeige finden → löschen
+   (Grund „Über Kleinanzeigen verkauft" o. Ä. ist egal; wenn gefragt: „Woanders verkauft").
+4. **Chrono24:** Uhren aus dem Feed verschwinden von selbst (12–24 h). Nur ein **von Hand** angelegtes
+   Inserat im Händlerbereich (`https://www.chrono24.de/dealer-area/`) suchen und deaktivieren.
+5. Danach jede Plattform gegenprüfen (Liste neu laden, Angebot steht nicht mehr unter „aktiv").
+
+**Browser:** Hannes ist in **seinem Google Chrome** bei eBay, Kleinanzeigen und Chrono24 angemeldet →
+Werkzeuge `mcp__claude-in-chrome__*` (Claude in Chrome) nehmen, nicht den eingebauten Browser.
+Landet eine Seite auf der Anmeldung: nicht selbst einloggen (kein Passwort, kein Code, kein Captcha),
+sondern Hannes bitten, sich in Chrome anzumelden, und die übrigen Plattformen weiter abarbeiten.
+
+**Zuordnung — nur eindeutig beenden.** Der Inserat-Link wird nicht gespeichert, also über Marke, Modell,
+Referenz, Baujahr, Band, Lieferumfang **und das erste Foto** (mit `assets/products/pXXX/0.jpg` vergleichen).
+Der Preis ist kein Beweis — er weicht zwischen Plattformen oft ab. Gibt es zwei Kandidaten (13.12.: zwei
+Sinn 956 auf eBay, eine mit Stahlband + Papieren = p611, eine andere am Lederband), nur den eindeutigen
+beenden, den anderen stehen lassen und im Bericht nennen. Ist keiner eindeutig: **genau eine** Frage.
+Nie „nebenbei" andere Inserate anfassen.
+
+**Bericht:** je Plattform eine Zeile — beendet (mit Angebotsnummer), nicht gefunden, oder wartet auf Login.
 
 ## Wörter, die Missverständnisse erzeugen
 
