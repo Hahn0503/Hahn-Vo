@@ -804,6 +804,39 @@
     "assets/products/p702/8.jpg"
    ],
    "shopifyId": "10995449266504"
+  },
+  {
+   "id": "p705",
+   "brand": "Cartier",
+   "name": "Santos de Cartier Large 39,8 mm Roségold WGSA0019 Jahr 2024",
+   "ref": "WGSA0019",
+   "price": 14590,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Full Set (Box & Papiere)",
+   "rating": "Sehr gut",
+   "year": "2024",
+   "size": "39,8 mm",
+   "material": "Roségold",
+   "dial": "Silber",
+   "strap": "Leder",
+   "movement": "Automatik",
+   "caliber": "1847 MC",
+   "glass": null,
+   "gender": "Herren",
+   "tax": "Regelbesteuerung",
+   "sku": "HV-P705",
+   "code": "705-26",
+   "added": "2026-12-17T17:12:00Z",
+   "desc": "Hier präsentieren wir die Cartier Santos de Cartier Large in 18 Karat Roségold, Ref. WGSA0019, aus dem Jahr 2024 im Full Set.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDas silberne Zifferblatt mit römischen Ziffern, Chemin de fer und gebläuten Schwertzeigern trifft auf die charakteristische verschraubte Lünette und die facettierte Krone mit blauem Cabochon. Angetrieben wird sie vom Cartier Manufakturkaliber 1847 MC mit Automatikaufzug und Datum. Geliefert mit originaler Cartier Box und Papieren auf blauem Lederband. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": null,
+   "warranty": null,
+   "images": [
+    "assets/products/p705/0.jpg",
+    "assets/products/p705/1.jpg"
+   ],
+   "shopifyId": "10996323221832"
   }
  ]
 }
