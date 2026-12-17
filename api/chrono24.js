@@ -53,7 +53,8 @@ var EINSTELLUNGEN = {
     '683-26': 5950,    // Rolex Datejust 36 16233, Website 5.690 € (Hannes, 07.12.2026)
     '682-26': 23490,   // Patek Philippe Annual Calendar 4936G-001, Website 22.790 € (Hannes, 08.12.2026)
     '665-26': 2190,    // TAG Heuer Aquaracer 300M WAY211A, Website 1.990 € (Hannes, 08.12.2026)
-    '701-26': 2550,    // Tudor Ranger 39 mm 79950, Website 2.390 € (Hannes, 17.12.2026)
+    '700-26': 2650,    // IWC Fliegeruhr Mark XV IW325313, Website 2.490 € (Hannes, 17.12.2026)
+    '701-26': 2550,   // Tudor Ranger 39 mm 79950, Website 2.390 € (Hannes, 17.12.2026)
     '702-26': 11990,   // Zenith Chronomaster Sport Skeleton 03.3130.3600/01.M3130, Website 11.490 € (Hannes, 17.12.2026)
   },
 
