@@ -764,6 +764,46 @@
     "assets/products/p691/10.jpg"
    ],
    "shopifyId": "10981683724616"
+  },
+  {
+   "id": "p702",
+   "brand": "Zenith",
+   "name": "Chronomaster Sport Skeleton 41 mm Edelstahl 03.3130.3600/01.M3130",
+   "ref": "03.3130.3600/01.M3130",
+   "price": 11490,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Full Set (Box & Papiere)",
+   "rating": "Sehr gut",
+   "year": null,
+   "size": "41 mm",
+   "material": "Edelstahl",
+   "dial": "Skelettiert",
+   "strap": "Edelstahl",
+   "movement": "Automatik",
+   "caliber": "El Primero 3600",
+   "glass": null,
+   "gender": "Herren",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P702",
+   "code": "702-26",
+   "added": "2026-12-17T11:42:55Z",
+   "desc": "Hier präsentieren wir die Zenith Chronomaster Sport Skeleton, Ref. 03.3130.3600/01.M3130, im Full Set mit zusätzlichem Kautschukband und Zenith-Faltschließe.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDas skelettierte Zifferblatt gibt den Blick frei auf das El-Primero-Chronographenwerk 3600 mit 36.000 Halbschwingungen pro Stunde, das Zeiten auf die Zehntelsekunde misst. Dazu kommen die schwarze Keramiklünette mit Zehntelsekunden-Skala, das 41-mm-Gehäuse aus Edelstahl und der Sichtboden. Geliefert mit originaler Zenith Box, Garantiekarte, Ersatzgliedern und Hangtag. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": "Im Lieferumfang enthalten: ein zusätzliches Zenith Kautschukband mit Zenith-Faltschließe.",
+   "warranty": null,
+   "images": [
+    "assets/products/p702/0.jpg",
+    "assets/products/p702/1.jpg",
+    "assets/products/p702/2.jpg",
+    "assets/products/p702/3.jpg",
+    "assets/products/p702/4.jpg",
+    "assets/products/p702/5.jpg",
+    "assets/products/p702/6.jpg",
+    "assets/products/p702/7.jpg",
+    "assets/products/p702/8.jpg"
+   ],
+   "shopifyId": "10995449266504"
   }
  ]
 }
