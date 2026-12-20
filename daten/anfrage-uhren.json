@@ -837,6 +837,42 @@
     "assets/products/p705/1.jpg"
    ],
    "shopifyId": "10996323221832"
+  },
+  {
+   "id": "p711",
+   "brand": "Rolex",
+   "name": "Yacht-Master 37 mm 268621 Stahl/Everose Zifferblatt Schiefergrau",
+   "ref": "268621",
+   "price": 10290,
+   "listPrice": null,
+   "status": "anfrage",
+   "category": "uhren",
+   "fullset": "Nur Uhr",
+   "rating": "Gut",
+   "year": null,
+   "size": "37 mm",
+   "material": "Edelstahl/Everose-Gold",
+   "dial": "Schiefergrau",
+   "strap": "Edelstahl/Everose-Gold",
+   "movement": "Automatik",
+   "caliber": "2236",
+   "glass": null,
+   "gender": "Herren",
+   "tax": "Differenzbesteuerung",
+   "sku": "HV-P711",
+   "code": "711-26",
+   "added": "2026-12-20T17:42:40Z",
+   "desc": "Hier präsentieren wir die Rolex Yacht-Master 37, Ref. 268621, in Edelstahl und 18 Karat Everose-Gold (Rolesor). Geliefert wird die Uhr ohne Box und Rolex-Papiere, dafür mit dem Servicedokument von Wempe aus 2024.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDas schiefergraue Zifferblatt mit Indizes und Zeigern in Everose-Gold harmoniert mit der drehbaren Lünette aus massivem 18 Karat Everose-Gold mit erhabenen Ziffern. Auf Wunsch kann die Uhr vor der Übergabe optional aufgearbeitet werden. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+   "note": "Die Uhr wurde 2024 bei Wempe einem Service unterzogen – das Servicedokument von Wempe wird mitgeliefert.\n\nAuf Wunsch kann die Uhr vor der Übergabe optional aufgearbeitet werden – sprechen Sie uns gerne darauf an.",
+   "warranty": null,
+   "images": [
+    "assets/products/p711/0.jpg",
+    "assets/products/p711/1.jpg",
+    "assets/products/p711/2.jpg",
+    "assets/products/p711/3.jpg",
+    "assets/products/p711/4.jpg"
+   ],
+   "shopifyId": "11001901056328"
   }
  ]
 }
