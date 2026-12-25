@@ -56,6 +56,8 @@ var EINSTELLUNGEN = {
     '700-26': 2650,    // IWC Fliegeruhr Mark XV IW325313, Website 2.490 € (Hannes, 17.12.2026)
     '701-26': 2550,   // Tudor Ranger 39 mm 79950, Website 2.390 € (Hannes, 17.12.2026)
     '702-26': 11990,   // Zenith Chronomaster Sport Skeleton 03.3130.3600/01.M3130, Website 11.490 € (Hannes, 17.12.2026)
+    'K-67': 3240,      // Audemars Piguet Code 11.59 Tischuhr, Website 2.990 € (Hannes, 25.12.2026)
+    'K-68': 4240,      // Audemars Piguet Royal Oak Tischuhr 50 Jahre, Website 3.990 € (Hannes, 25.12.2026)
   },
 
   /* Uhren ohne Bestand gar nicht erst ausliefern. Dadurch verschwindet eine
