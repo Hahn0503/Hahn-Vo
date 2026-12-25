@@ -36,7 +36,7 @@ Stand 04.09.2026. Die Landkarte für jeden, der das System übernimmt — Mensch
 | Rückfalldatei | `tools/fallback_bauen.py` → `js/data.js` (`window.PRODUCTS`) | Repo |
 | Live prüfen, committen, pushen | `tools/uhr.py` | hahn-vo.de |
 
-Danach: Website zeigt die Uhr binnen 5 Minuten, Chrono24 zieht sie beim nächsten Abruf (12–24 h).
+Danach: Website zeigt die Uhr binnen 5 Minuten. Auf Chrono24 erscheint sie **nicht** von selbst — dort von Hand anlegen (`CHRONO24-FEED.md`).
 
 ## Status-Logik
 
@@ -100,7 +100,7 @@ Interner Status heißt im Code weiterhin `anfrage` — nur die Beschriftung ist 
 | Push → live | ~40 s (statische Dateien, Bilder) |
 | Shopify-Änderung → Website | bis 5 min (Edge-Cache von `/api/katalog.json`); `?frisch=1` umgeht ihn — nur für Tests |
 | Kasse | immer sofort (rechnet direkt mit Shopify) |
-| Chrono24 | 12–24 h |
+| Chrono24 | gar nicht von selbst — Handarbeit im Händlerbereich |
 | Kleinanzeigen-Sperre | 25 s warten, bis zu 6 Versuche |
 
 ## Konten (Stand 04.09.2026)
@@ -112,7 +112,7 @@ Interner Status heißt im Code weiterhin `anfrage` — nur die Beschriftung ist 
 | Vercel | Projekt `hahn-vo-df1c`, Team von Valentin (Hobby) — eigenes Team geplant | Hosting, Analytics, Env-Vars `RESEND_API_KEY`, `ANFRAGE_AN` |
 | GoDaddy | Hahn & Vo | Domain hahn-vo.de, DNS (A → Vercel, `www` → Vercel, `shop` → Shopify) |
 | Resend | Konto auf info@hahntime.com | Mailversand der Formulare |
-| Chrono24 | Händlerkonto `hahnundvo` | Feed-Abnehmer (ob der Feed aktiv ist: mit Chrono24 klären) |
+| Chrono24 | Händlerkonto `hahnundvo` | Inserate von Hand; der Feed wird offenbar nicht abgeholt (25.12.2026), Freischaltung mit Chrono24 klären |
 
 Suchmaschinen: Search Console, Bing Webmaster und Google-Unternehmensprofil gehören auf Hannes' Konto — Anleitung und Begründung in `docs/Hahn-Vo-Google-Bing-Anmeldung.pdf` (Quelle `docs/suchmaschinen-anmeldung.html`).
 Details zur Übergabe: `docs/UEBERGABE.md`. Was schiefging und warum: `docs/PROBLEME-UND-LOESUNGEN.md`.

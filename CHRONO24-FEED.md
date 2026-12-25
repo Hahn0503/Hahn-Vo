@@ -1,5 +1,20 @@
 # Chrono24-Warenfeed
 
+> **Stand 25.12.2026: Der Feed wird offenbar nicht abgeholt.** Mehrere Uhren
+> haben auf Chrono24 andere Preise und Titel als im Feed (z. B. 701-26: dort
+> 2.590 €, im Feed 2.550 €), K-67 und K-68 standen im Feed, aber nicht auf
+> Chrono24. Vom Chrono24-Support bestätigt ist das nicht. Alles, was unten über
+> den Abruf steht, gilt erst nach der Freischaltung.
+>
+> **Bis dahin von Hand**, über Hannes' Chrome im Händlerbereich:
+> neu unter `https://www.chrono24.de/dealer-area/offer/dealer-offer.htm`,
+> ändern und beenden unter `…/offer/offer-list.htm`. Vorher dort nach dem
+> internen Code suchen, damit nichts doppelt steht. Nach dem Speichern das
+> öffentliche Inserat ansehen, erst dann „online" melden.
+>
+> **Wird der Feed später freigeschaltet, drohen Dubletten** mit allen von Hand
+> angelegten Inseraten — vorher klären, siehe unten.
+
 Der Feed liegt unter **`/chrono24.xml`**, aktuell also
 
 ```
@@ -11,8 +26,8 @@ Sobald die eigene Domain steht, wird daraus `https://shop.hahn-vo.de/chrono24.xm
 
 ## Was das ist
 
-Eine XML-Datei, die den kompletten verfügbaren Bestand aufzählt. Chrono24 ruft
-sie alle 12 bis 24 Stunden von selbst ab. Es wird nichts hochgeladen, nichts
+Eine XML-Datei, die den kompletten verfügbaren Bestand aufzählt. Nach einer
+Freischaltung würde Chrono24 sie alle 12 bis 24 Stunden von selbst abrufen. Es wird nichts hochgeladen, nichts
 verschickt, nichts gespeichert: Die Datei entsteht **im Moment des Abrufs** aus
 dem aktuellen Shopify-Bestand.
 

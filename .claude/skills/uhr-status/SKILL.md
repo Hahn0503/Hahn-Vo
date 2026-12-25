@@ -61,8 +61,8 @@ Heißt: Website **und** alle Verkaufsplattformen. Reihenfolge, ohne Rückfrage:
 2. **eBay:** `https://www.ebay.de/sh/lst/active` → Angebot finden → „Weitere Aktionen" → „Angebot beenden" → bestätigen.
 3. **Kleinanzeigen:** `https://www.kleinanzeigen.de/m-meine-anzeigen.html` → Anzeige finden → löschen
    (Grund „Über Kleinanzeigen verkauft" o. Ä. ist egal; wenn gefragt: „Woanders verkauft").
-4. **Chrono24:** Uhren aus dem Feed verschwinden von selbst (12–24 h). Nur ein **von Hand** angelegtes
-   Inserat im Händlerbereich (`https://www.chrono24.de/dealer-area/`) suchen und deaktivieren.
+4. **Chrono24:** verschwindet **nicht** von selbst (der Feed wird offenbar nicht abgeholt, 25.12.2026). Inserat unter
+   `https://www.chrono24.de/dealer-area/offer/offer-list.htm` suchen (interner Code) und deaktivieren.
 5. Danach jede Plattform gegenprüfen (Liste neu laden, Angebot steht nicht mehr unter „aktiv").
 
 **Browser:** Hannes ist in **seinem Google Chrome** bei eBay, Kleinanzeigen und Chrono24 angemeldet →
@@ -97,6 +97,6 @@ nachziehen und committen, weil der Cloud-Auftrag die Rückfalldatei nicht kennt.
 
 ## Nachwirkungen, die du nennst
 
-- Chrono24 zieht den Feed alle 12–24 h; verkaufte Uhren verschwinden dort von selbst, ein von Hand angelegtes Chrono24-Inserat muss Hannes selbst beenden.
+- Chrono24 zieht nichts nach: Steht die Uhr dort, bleibt das Inserat mit altem Stand und altem Preis online, bis es von Hand geändert oder beendet wird. Im Bericht nennen; bei „überall verkauft" selbst erledigen (siehe oben).
 - Besucher sehen den neuen Stand bis zu fünf Minuten später (Edge-Cache). Für den Kauf ist das egal — die Kasse rechnet immer mit Shopify.
 - Der Preis in der Kasse kommt aus Shopify, nicht von der Seite: Preisänderung wirkt sofort auf Zahlungen.

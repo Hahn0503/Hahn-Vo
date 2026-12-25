@@ -3,7 +3,11 @@
 Seit dem 26.08.2026 holt die Website ihren Bestand direkt aus Shopify. Für den
 Alltag heißt das:
 
-> **Eine Uhr wird nur noch in Shopify gepflegt. Website und Chrono24 ziehen nach.**
+> **Eine Uhr wird nur noch in Shopify gepflegt. Die Website zieht nach — Chrono24 nicht.**
+>
+> Chrono24 holt unseren Feed nach allem Anschein nicht ab (geprüft 25.12.2026). Die
+> Spalte „Chrono24" unten gilt erst, wenn der Feed dort freigeschaltet ist. Bis
+> dahin Inserate im Händlerbereich von Hand pflegen, siehe `CHRONO24-FEED.md`.
 
 Niemand muss mehr eine Datei bearbeiten oder etwas hochladen.
 
@@ -14,7 +18,7 @@ Niemand muss mehr eine Datei bearbeiten oder etwas hochladen.
 
 ## Was wo landet
 
-| In Shopify | Website | Chrono24 |
+| In Shopify | Website | Chrono24 (erst nach Freischaltung) |
 |---|---|---|
 | Neue Uhr angelegt | erscheint im Shop | neue Anzeige |
 | Preis geändert | neuer Preis | neuer Preis |
@@ -24,7 +28,7 @@ Niemand muss mehr eine Datei bearbeiten oder etwas hochladen.
 | Uhr gelöscht | verschwindet | verschwindet |
 
 **Wie lange dauert es?** Die Website übernimmt Änderungen nach spätestens
-**fünf Minuten**, Chrono24 beim nächsten Abruf, also **innerhalb eines Tages**.
+**fünf Minuten**. Chrono24 ändert sich derzeit nur von Hand.
 Wer sofort nachsehen will, hängt an die Adresse ein `?x=1` an — das umgeht den
 Zwischenspeicher.
 
@@ -55,7 +59,7 @@ Reiseetui hinterlegt.
 ## Wenn eine Uhr verkauft ist
 
 Bestand auf **0** setzen. Sie bleibt dann als „Verkauft" im Shop stehen (gut
-für die Wirkung: man sieht, was durchgeht) und verschwindet von Chrono24.
+für die Wirkung: man sieht, was durchgeht). Das Chrono24-Inserat von Hand beenden.
 Soll sie ganz weg, das Produkt in Shopify löschen.
 
 ## Eine Uhr von Chrono24 fernhalten

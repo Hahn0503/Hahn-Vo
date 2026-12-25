@@ -50,7 +50,7 @@ unverändert zurückgeben. Keine Mutationen freihändig, nie „nebenbei" an and
 - **`js/data.js`** = Rückfalldatei (Shopify nicht erreichbar) + Zuordnung `pXXX → Shopify-ID` + Kundenstimmen/FAQ/Kontakt. Wird von `tools/fallback_bauen.py` erzeugt; die lokale Zuordnung gewinnt.
 - **`assets/products/pXXX/N.jpg`** = eigene Kopie der Bilder; Shopify lädt neue Bilder von genau dort (öffentliche hahn-vo.de-Adresse).
 - **Git push auf `main` → Vercel deployt** (~40 s). Kein Vercel-Zugang nötig.
-- **`/chrono24.xml`** = Feed aus demselben Bestand (`api/chrono24.js`), Chrono24 zieht ihn 12–24-stündlich.
+- **`/chrono24.xml`** = Feed aus demselben Bestand (`api/chrono24.js`). **Chrono24 holt ihn nach allem Anschein nicht ab** (geprüft 25.12.2026) — Inserate dort von Hand im Händlerbereich anlegen, ändern, beenden: `CHRONO24-FEED.md`.
 - **`api/anfrage.js`** schickt Suchauftrag/Ankauf per Resend an `info@hahntime.com`.
 
 ## Stolperfallen, die schon einmal Schaden angerichtet haben
@@ -63,6 +63,7 @@ Vollständig mit Ursache und Lösung: `docs/PROBLEME-UND-LOESUNGEN.md`. Die wich
 - Bild-URLs von Kleinanzeigen an Shopify: Tippfehler → Medium FAILED. Bilder liegen deshalb im Projekt.
 - Kleinanzeigen: eigene Galerie = `$_59.AUTO`-Block vor dem Verkäufer-Avatar; danach fremde „ähnliche Anzeigen" (oft eigene andere Uhren!).
 - Kleinanzeigen-Inserate können Vorlagenfehler enthalten (Omega mit „Rolex GMT-Master"-Text) — nicht übernehmen, melden.
+- Chrono24 aktualisiert sich **nicht** von selbst: nie melden, eine Uhr, ein Preis oder „verkauft" erscheine dort automatisch. Ein Eintrag im Feed ist kein Inserat.
 - `publishableUnpublish` blockt der Connector — ausblenden über `AUSSCHLUSS` in `api/katalog.js`.
 - Alte GoDaddy-Kennungen (p426, p2446 …) folgen keinem Schema; neue Kennungen = `p` + Code-Präfix, vorher `tools/uhr.py frei`.
 - Deko-Ebenen (`::before` mit Verlauf) legen sich über Inhalt → milchige Bilder; Zähler brauchen den Endwert im HTML; GSAP + CSS-Transform addieren sich.

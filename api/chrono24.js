@@ -1,7 +1,8 @@
 /* HAHN & VO — Chrono24-Warenfeed.
  *
- * Chrono24 ruft diese Adresse alle 12–24 Stunden ab und liest den Bestand
- * daraus. Die Datei wird bei jedem Abruf neu erzeugt, direkt aus Shopify —
+ * Achtung: Chrono24 holt diese Adresse nach allem Anschein nicht ab (geprüft
+ * 25.12.2026, siehe CHRONO24-FEED.md). Ein Preis hier ändert kein Inserat —
+ * Inserate werden im Händlerbereich von Hand gepflegt. Die Datei wird bei jedem Abruf neu erzeugt, direkt aus Shopify —
  * es gibt also nichts hochzuladen und nichts, was veralten kann.
  *
  * Erreichbar unter /chrono24.xml (Umleitung in vercel.json).

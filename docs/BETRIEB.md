@@ -19,7 +19,7 @@ Claude findet sie von selbst.
 | „… für 3.250 €" | wie oben, mit deinem Preis |
 | „`<eBay-Link>` auf die Website" / „`<Chrono24-Link>` …" | dasselbe; wenn die Plattform sperrt, sagt Claude dir, dass du die Fotos in einen Ordner ziehen sollst |
 | „Fotos liegen in ~/Desktop/neue-uhr, Beschreibung in der beschreibung.txt" | Ordner-Eingang, funktioniert immer |
-| „hahn-vo.de/produkt?id=p567 auf verkauft" | Bestand 0, „Verkauft" bleibt sichtbar, Chrono24 nimmt sie beim nächsten Abruf raus |
+| „hahn-vo.de/produkt?id=p567 auf verkauft" | Bestand 0, „Verkauft" bleibt sichtbar. Chrono24 ändert sich nicht mit — dafür „überall verkauft" sagen |
 | „p567 reservieren" / „Reservierung bei p567 raus" | Kennzeichen setzen/entfernen |
 | „p567 Preis auf 3.250" / „p567 auf Sale, 9.190 statt 9.990" | Preis bzw. Streichpreis |
 | „p567 komplett löschen" | weg aus Shopify und Website (Claude fragt nach, wenn „rausnehmen" nicht eindeutig ist) |
