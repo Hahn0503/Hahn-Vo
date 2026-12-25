@@ -669,8 +669,11 @@ def uhr_laden_und_pruefen(ordner):
 
     # Felder
     felder = u.get('felder') or {}
+    # "ohne_angabe": ["durchmesser"] — Hannes kennt den Wert nicht und will ihn
+    # weglassen (25.12.2026, p687). Weglassen schlägt Schätzen.
+    ohne = u.get('ohne_angabe') or []
     for k in PFLICHT:
-        if not felder.get(k):
+        if not felder.get(k) and k not in ohne:
             probleme.append('felder.%s fehlt' % k)
     for k, erlaubt in WAHL.items():
         if k == 'besteuerung':
