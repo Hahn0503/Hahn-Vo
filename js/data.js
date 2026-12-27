@@ -2594,7 +2594,13 @@ window.PRODUCTS = [
   "warranty": null,
   "images": [
    "assets/products/p705/0.jpg",
-   "assets/products/p705/1.jpg"
+   "assets/products/p705/1.jpg",
+   "assets/products/p705/2.jpg",
+   "assets/products/p705/3.jpg",
+   "assets/products/p705/4.jpg",
+   "assets/products/p705/5.jpg",
+   "assets/products/p705/6.jpg",
+   "assets/products/p705/7.jpg"
   ],
   "shopifyId": "10996323221832"
  },
