@@ -278,6 +278,15 @@
   var kachel = document.getElementById('pdGarantie');
   if (kachel) kachel.querySelector('b').textContent = monate + ' Monate';
 
+  /* Echtheits-Kachel: Bei Uhren mit Aftermarket-Teilen stimmt „alle Teile sind
+     original" nicht. Auf Hannes' Wunsch nur für 704-26 (27.12.2026); weitere
+     Codes hier UND in api/produkt.js eintragen. */
+  var ECHTHEIT_ABWEICHEND = ['704-26'];
+  var echt = document.getElementById('pdEchtheit');
+  if (echt && ECHTHEIT_ABWEICHEND.indexOf(String(p.code || '')) !== -1) {
+    echt.querySelector('span').textContent = 'Auf Echtheit geprüft – Abweichungen stehen unter „Besonderheiten“';
+  }
+
   /* Unser Versprechen — gleicher Text unter jeder Uhr */
   var VERSPRECHEN = [
     'Jeder Zeitmesser wird auf Echtheit, Funktion und Ganggenauigkeit überprüft. Sie bekommen also das Rundum-Sorglos-Paket und zusätzlich ' + monate + ' Monate Garantie, wobei die Wasserdichtigkeit ausgeschlossen ist.',

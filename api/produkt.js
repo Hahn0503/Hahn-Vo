@@ -252,6 +252,11 @@ function rendern(p) {
       .map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('');
   html = html.replace('<div id="pdGarantie"><b>12 Monate</b>',
     '<div id="pdGarantie"><b>' + garantieMonate(p) + ' Monate</b>');
+  /* Echtheits-Kachel bei Uhren mit Aftermarket-Teilen (gleiche Liste in js/product.js) */
+  if (['704-26'].indexOf(String(p.code || '')) !== -1) {
+    html = html.replace('Auf Echtheit geprüft – alle Teile sind original',
+      'Auf Echtheit geprüft – Abweichungen stehen unter „Besonderheiten“');
+  }
   html = html.replace('<div class="pd-desc" id="pdDesc"></div>', '<div class="pd-desc" id="pdDesc">' + descHtml + '</div>');
 
   /* Besonderheiten dieser Uhr (Metafeld uhr.hinweis) — eigener Block oben,
