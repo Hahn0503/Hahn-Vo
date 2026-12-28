@@ -98,7 +98,7 @@ function abfrage(cursor) {
     /* Bestandszahlen darf der öffentliche Token nicht lesen; availableForSale
      * genügt: Shopify setzt es auf false, sobald der Bestand 0 ist. */
     'edges{node{id title descriptionHtml availableForSale createdAt updatedAt ' +
-    'images(first:16){edges{node{url}}} ' +
+    'images(first:20){edges{node{url}}} ' +
     'variants(first:1){edges{node{id price{amount} compareAtPrice{amount}}}} ' +
     'metafields(identifiers:[' + ids + ']){key value}}}}}';
 }
