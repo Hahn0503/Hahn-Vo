@@ -2080,7 +2080,7 @@ window.PRODUCTS = [
   "id": "p693",
   "brand": "Tudor",
   "name": "Submariner Date Edelstahl Schwarz 1990er-Jahre",
-  "ref": null,
+  "ref": "79090",
   "price": 5790,
   "listPrice": null,
   "status": "available",
