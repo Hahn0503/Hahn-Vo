@@ -286,6 +286,10 @@
   if (echt && ECHTHEIT_ABWEICHEND.indexOf(String(p.code || '')) !== -1) {
     echt.querySelector('span').textContent = 'Auf Echtheit geprüft – Abweichungen stehen unter „Besonderheiten“';
   }
+  /* Herkunft einzelner Teile unbekannt (729-27: Diamantlünette): keine Aussage dazu */
+  if (echt && ['729-27'].indexOf(String(p.code || '')) !== -1) {
+    echt.querySelector('span').textContent = 'Auf Echtheit geprüft';
+  }
 
   /* Unser Versprechen — gleicher Text unter jeder Uhr */
   var VERSPRECHEN = [

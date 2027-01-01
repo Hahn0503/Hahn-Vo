@@ -257,6 +257,10 @@ function rendern(p) {
     html = html.replace('Auf Echtheit geprüft – alle Teile sind original',
       'Auf Echtheit geprüft – Abweichungen stehen unter „Besonderheiten“');
   }
+  /* Herkunft einzelner Teile unbekannt (729-27: Diamantlünette): keine Aussage dazu */
+  if (['729-27'].indexOf(String(p.code || '')) !== -1) {
+    html = html.replace('Auf Echtheit geprüft – alle Teile sind original', 'Auf Echtheit geprüft');
+  }
   html = html.replace('<div class="pd-desc" id="pdDesc"></div>', '<div class="pd-desc" id="pdDesc">' + descHtml + '</div>');
 
   /* Besonderheiten dieser Uhr (Metafeld uhr.hinweis) — eigener Block oben,
