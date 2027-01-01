@@ -2583,6 +2583,49 @@ window.PRODUCTS = [
   "shopifyId": "11001901056328"
  },
  {
+  "id": "p729",
+  "brand": "Patek Philippe",
+  "name": "Nautilus 4700 Damen Stahl/Gelbgold Diamantlünette",
+  "ref": "4700",
+  "price": 20750,
+  "listPrice": null,
+  "status": "anfrage",
+  "category": "uhren",
+  "fullset": "Nur Box",
+  "rating": "Gut",
+  "year": null,
+  "size": null,
+  "material": "Edelstahl/Gelbgold",
+  "dial": "Gold",
+  "strap": "Edelstahl/Gelbgold",
+  "movement": "Quarz",
+  "caliber": null,
+  "glass": null,
+  "gender": "Damen",
+  "tax": "Differenzbesteuerung",
+  "sku": null,
+  "code": "729-27",
+  "added": "2027-01-01T15:12:47Z",
+  "desc": "Hier präsentieren wir die Patek Philippe Nautilus, Ref. 4700, in Edelstahl und Gelbgold. Das goldfarbene Zifferblatt trägt die typischen horizontalen Rillen, dazu aufgesetzte Stabindizes und das Datum bei 3 Uhr. Die Lünette ist mit Diamanten besetzt.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDas Armband ist extra lang und passt für einen Handgelenksumfang von 16 bis 16,5 cm. Auf Wunsch arbeiten wir die Uhr kostenlos für Sie auf. Die Uhr wird mit einer Patek Philippe Travelbox geliefert. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
+  "note": "Die Lünette ist mit Diamanten besetzt.\n\nAuf Wunsch arbeiten wir die Uhr kostenlos für Sie auf.\n\nDas Armband ist extra lang und passt für einen Handgelenksumfang von 16 bis 16,5 cm. Geliefert mit Patek Philippe Travelbox.",
+  "warranty": null,
+  "images": [
+   "assets/products/p729/0.jpg",
+   "assets/products/p729/1.jpg",
+   "assets/products/p729/2.jpg",
+   "assets/products/p729/3.jpg",
+   "assets/products/p729/4.jpg",
+   "assets/products/p729/5.jpg",
+   "assets/products/p729/6.jpg",
+   "assets/products/p729/7.jpg",
+   "assets/products/p729/8.jpg",
+   "assets/products/p729/9.jpg",
+   "assets/products/p729/10.jpg",
+   "assets/products/p729/11.jpg"
+  ],
+  "shopifyId": "11022844854600"
+ },
+ {
   "id": "p427",
   "brand": "Tudor",
   "name": "Royal 34 mm",
@@ -4147,6 +4190,7 @@ window.SHOPIFY = {
   "p691": "10981683724616",
   "p705": "10996323221832",
   "p711": "11001901056328",
+  "p729": "11022844854600",
   "p427": "10219712774472",
   "p632": "10715517878600",
   "p693": "11016838250824",
@@ -4181,7 +4225,6 @@ window.SHOPIFY = {
   "p604": "10328467472712",
   "p623": "10358782001480",
   "p597": "10630940721480",
-  "p702": "10995449266504",
-  "p729": "11022844854600"
+  "p702": "10995449266504"
  }
 };
