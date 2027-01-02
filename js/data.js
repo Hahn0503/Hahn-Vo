@@ -2820,46 +2820,6 @@ window.PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0980/8393/0440/files/jlc-master-ultra-thin-719-07-lederband-innen.jpg?v=1798645787"
   ],
   "shopifyId": "11020371820872"
- },
- {
-  "id": "p702",
-  "brand": "Zenith",
-  "name": "Chronomaster Sport Skeleton 41 mm Edelstahl 03.3130.3600/01.M3130 Jahr 2026",
-  "ref": "03.3130.3600/01.M3130",
-  "price": 11490,
-  "listPrice": null,
-  "status": "sold",
-  "category": "uhren",
-  "fullset": "Full Set (Box & Papiere)",
-  "rating": "Sehr gut",
-  "year": "2026",
-  "size": "41 mm",
-  "material": "Edelstahl",
-  "dial": "Skelettiert",
-  "strap": "Edelstahl",
-  "movement": "Automatik",
-  "caliber": "El Primero 3600",
-  "glass": null,
-  "gender": "Herren",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "702-26",
-  "added": "2026-12-17T11:42:55Z",
-  "desc": "Hier präsentieren wir die Zenith Chronomaster Sport Skeleton, Ref. 03.3130.3600/01.M3130, aus dem Jahr 2026 im Full Set mit zusätzlichem Kautschukband und Zenith-Faltschließe.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\nDas skelettierte Zifferblatt gibt den Blick frei auf das El-Primero-Chronographenwerk 3600 mit 36.000 Halbschwingungen pro Stunde, das Zeiten auf die Zehntelsekunde misst. Dazu kommen die schwarze Keramiklünette mit Zehntelsekunden-Skala, das 41-mm-Gehäuse aus Edelstahl und der Sichtboden. Geliefert mit originaler Zenith Box, Garantiekarte, Ersatzgliedern und Hangtag. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
-  "note": "Im Lieferumfang enthalten: ein zusätzliches Zenith Kautschukband mit Zenith-Faltschließe.",
-  "warranty": null,
-  "images": [
-   "assets/products/p702/0.jpg",
-   "assets/products/p702/1.jpg",
-   "assets/products/p702/2.jpg",
-   "assets/products/p702/3.jpg",
-   "assets/products/p702/4.jpg",
-   "assets/products/p702/5.jpg",
-   "assets/products/p702/6.jpg",
-   "assets/products/p702/7.jpg",
-   "assets/products/p702/8.jpg"
-  ],
-  "shopifyId": "10995449266504"
  }
 ];
 
@@ -3056,7 +3016,6 @@ window.SHOPIFY = {
   "p682": "10978254913864",
   "s7885128": "11015367885128",
   "s4388296": "11020354388296",
-  "s1820872": "11020371820872",
-  "p702": "10995449266504"
+  "s1820872": "11020371820872"
  }
 };
