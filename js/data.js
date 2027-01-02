@@ -3307,14 +3307,14 @@ window.PRODUCTS = [
   "note": null,
   "warranty": null,
   "images": [
-   "assets/products/p650/0.jpg",
-   "assets/products/p650/1.jpg",
-   "assets/products/p650/2.jpg",
-   "assets/products/p650/3.jpg",
-   "assets/products/p650/4.jpg",
-   "assets/products/p650/5.jpg",
-   "assets/products/p650/6.jpg",
-   "assets/products/p650/7.jpg"
+   "assets/products/p650/0.jpg?v=9",
+   "assets/products/p650/1.jpg?v=9",
+   "assets/products/p650/2.jpg?v=9",
+   "assets/products/p650/3.jpg?v=9",
+   "assets/products/p650/4.jpg?v=9",
+   "assets/products/p650/5.jpg?v=9",
+   "assets/products/p650/6.jpg?v=9",
+   "assets/products/p650/7.jpg?v=9"
   ],
   "shopifyId": "10631525695816"
  },
@@ -3566,6 +3566,7 @@ window.SHOPIFY = {
   "p604": "10328467472712",
   "p623": "10358782001480",
   "p597": "10630940721480",
+  "p650": "10631525695816",
   "p702": "10995449266504"
  }
 };
