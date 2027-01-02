@@ -3280,45 +3280,6 @@ window.PRODUCTS = [
   "shopifyId": "10630940721480"
  },
  {
-  "id": "p650",
-  "brand": "Speake-Marin",
-  "name": "Ripples Blue Jeans Limited Edition 40,3 mm Stahl",
-  "ref": "604015480",
-  "price": 13490,
-  "listPrice": null,
-  "status": "sold",
-  "category": "uhren",
-  "fullset": "Full Set (Box & Papiere)",
-  "rating": "Ungetragen",
-  "year": "2024",
-  "size": "40,3 mm",
-  "material": "Edelstahl",
-  "dial": "Blau",
-  "strap": "Edelstahl",
-  "movement": "Automatik",
-  "caliber": null,
-  "glass": null,
-  "gender": "Herren",
-  "tax": "Differenzbesteuerung",
-  "sku": null,
-  "code": "K-17",
-  "added": "2026-11-15T17:29:52Z",
-  "desc": "Hier präsentieren wir die Speake-Marin Ripples Blue Jeans, limitiert auf 60 Exemplare, Ref. 604015480 — hellblaues Zifferblatt mit dem typischen Wellenmuster und dunkelblauer kleiner Sekunde, Gehäuse und Gliederband aus Edelstahl mit Faltschließe.\n\nUnsere Bilder sind unbearbeitet und zeigen jedes Detail – mehr, als das bloße Auge wahrnimmt.\n\n40,3 mm Durchmesser, Automatikwerk. Die Uhr ist neu und ungetragen, Kaufdatum März 2024. Geliefert mit Box und Papieren. Der vollständige Lieferumfang ist auf den Bildern ersichtlich.",
-  "note": null,
-  "warranty": null,
-  "images": [
-   "assets/products/p650/0.jpg?v=9",
-   "assets/products/p650/1.jpg?v=9",
-   "assets/products/p650/2.jpg?v=9",
-   "assets/products/p650/3.jpg?v=9",
-   "assets/products/p650/4.jpg?v=9",
-   "assets/products/p650/5.jpg?v=9",
-   "assets/products/p650/6.jpg?v=9",
-   "assets/products/p650/7.jpg?v=9"
-  ],
-  "shopifyId": "10631525695816"
- },
- {
   "id": "p702",
   "brand": "Zenith",
   "name": "Chronomaster Sport Skeleton 41 mm Edelstahl 03.3130.3600/01.M3130 Jahr 2026",
@@ -3565,7 +3526,7 @@ window.SHOPIFY = {
   "s1820872": "11020371820872",
   "p604": "10328467472712",
   "p623": "10358782001480",
-  "p650": "10631525695816",
+  "p597": "10630940721480",
   "p702": "10995449266504"
  }
 };
